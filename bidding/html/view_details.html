@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width initial-scale=1.0">
+        <title>Product Details</title>
+        <link rel="stylesheet" href="../css/view_details.css">
+    </head>
+    <body>
+
+        <div class="parents">
+            <header>
+                <nav>
+                    <div id="top-left">
+                        <img src="../logo/logo.png" alt="Company Logo" id="company_logo">
+                        <div id="company_name">
+                            <span id="first">Transport</span>
+                            <span id="second">Bidding</span>
+                        </div>
+                    </div>
+                    <div id="top-right">
+                        <ul>
+                            <li type="none"><a href="../html/index.html">Home</a></li>
+                            <li type="none">Post a Contracts</li>
+                            <li type="none">Browse Contracts</li>
+                        </ul>
+                        <div id="user_details">
+                            <img src="../logo/profile.png" alt="profile" id="profile_image">
+                            <a href="../html/signup.html" id="user_name">Roshan Ansari</a>
+                        </div>
+                         <img src="../logo/burger-bar.png" alt="hamburger" id="hamburger">
+                    </div>
+                </nav>
+            </header>
+    
+            <main>
+                <p id="product_name">Nexon</p>
+                <img src="" alt="product_image" id="productImage">
+    
+                <div class="location_details">
+                    <div id="location_details_label">
+                        <span>Pickup Location</span>
+                        <span>→</span>
+                        <span>Delivery Location</span>
+                    </div>
+                    <div id="location">
+                        <span id="pickup_location">Haryana, India</span>
+                        <span id="delivery_location">Delhi, India</span>
+                    </div>
+                </div>
+    
+                <div class="budget_deadline">
+                    <div id="budget">
+                        <p>Offered Budget</p>
+                        <p><span>₹</span><span id="updatePrice">10000</span></p>
+                    </div>
+                    <div id="deadline">
+                        <p>Deadline</p>
+                        <p>May 20, 2025</p>
+                    </div>
+                </div>
+                
+                <div class="product_details">
+                    <div id="weight">
+                        <span>Weight</span>
+                        <span>1346kg</span>
+                    </div>
+                    <div id="size">
+                        <span>Dimension(mm)</span>
+                        <span>3995×1804×1620</span>
+                    </div>
+                </div>
+    
+                <div id="description">
+                    <p class="description_title">Description</p>
+                    <p class="description_body">
+                        Lorem ipsum, dolor sit amet consectetur adipisicing elit. 
+                        Nesciunt ullam dolorem quo, laudantium ratione veritatis 
+                        odio quos dignissimos ab perspiciatis voluptatibus fugiat 
+                        enim doloremque provident culpa perferendis facilis eligendi
+                        deserunt?
+                    </p>
+                    <input placeholder="Enter Amount" type="number" autofocus=" " id="biddingAmount">
+                    <a class="bid_button" onclick="bid()">Place a Bid</a>
+                </div>
+            </main>
+        </div>
+
+       <script src="../javascript/script.js">
+       </script>
+    </body>
+</html>

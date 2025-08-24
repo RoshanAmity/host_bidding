@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width initial-scale=1.0">
+    <title>Log In</title>
+    <link rel="stylesheet" href="../css/signup.css">
+</head>
+
+<body>
+    <div>
+        <form>
+            <img src="../logo/logo.png" alt="logo" id="logo">
+            <p class="title">LOGIN</p>
+            <input type="email" placeholder="Email Address" autofocus="">
+            <div class="password">
+                <input type="password" placeholder="Password" id="password" onkeyup="passwordValidation(this.value)"
+                    autocomplete="off">
+            </div>
+            <a class="Forget" href="../html/forget.html">Forgot password?</a>
+            <button class="Signup">Log In</button>
+            <p>Already have an account? <a href="../html/signup.html">Sign Up</a></p>
+        </form>
+    </div>
+
+</body>
+<script src="../javascript/passwordValdation.js"></script>
+
+</html>

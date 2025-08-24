@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width,  initial-scale=1.0">
+    <link rel="stylesheet" href="/css/styles.css">
+    <title>Transport Bidding</title>
+</head>
+
+<body>
+    <div class="parents">
+
+        <!--NavBar-->
+        <header>
+            <nav>
+                <!--Left Side of Navbar-->
+                <div class="CompanyName">
+                    <img src="../logo/logo.png" alt="Company Logo" id="Company_logo">
+                    <div>
+                        <span id="first">Transport</span>
+                        <span id="second"> Bidding</span>
+                    </div>
+                </div>
+
+                <!--Right Side of Navbar-->
+                <div class="top-right">
+                    <div id="formButton">
+                        <ul>
+                            <li type="none"><a>Home</a></li>
+                            <li type="none"><a>Post a Contract</a></li>
+                            <li type="none"><a>Browse Contracts</a></li>
+                        </ul>
+                        <div class="profile">
+                            <img src="../logo/profile.png" id="profile_image">
+                            <a href="../html/signup.html" class="user"><span>Roshan Ansari</span></a>
+                        </div>
+                    </div>
+                    <!--Hamburger Menu-->
+                    <img src="../logo/burger-bar.png" alt="hamburger" id="hamburger" onclick="slideMenu()">
+                </div>
+            </nav>
+        </header>
+
+        <!--Hero Section Code-->
+        <main class="mains">
+
+            <div class="top">
+                <p id="title">Search transport contracts by location, cargo type, etc.</p>
+
+                <!--SearchBar-->
+                <div id="searchbar">
+                    <img src="../logo/searchicon.png" id="searchicon" onclick="search()">
+                    <input type="text" placeholder="Search transport contracts by location, cargo type, etc."
+                        id="search">
+                </div>
+
+                <!--Select section bar-->
+                <div class="details">
+
+                    <div class="category">
+                        <span>Category</span>
+                        <select id="product_cat">
+                            <option>Select Category</option>
+                            <option name="car" value="car">Car</option>
+                            <option name="bike" value="bike">Bike</option>
+                            <option name="antique" value="antique">Antiques</option>
+                            <option name="home_shift" value="home_shift">Home Shift</option>
+                            <option name="Documents" value="Documents">Documents</option>
+                        </select>
+                    </div>
+
+                    <div class="Pickup_Location">
+                        <span>Pickup Location</span>
+                        <select id="pickup">
+                            <option>Select Pickup Location</option>
+                            <option name="haryana" value="haryana">Haryana</option>
+                            <option name="delhi" value="delhi">Delhi</option>
+                            <option name="mumbai" value="mumbai">Mumbai</option>
+                            <option name="punjab" value="punjab">Punjab</option>
+                            <option name="U.P" value="U.P">Uttar Pardesh</option>
+                        </select>
+                    </div>
+
+                    <div class="Delivery_Location">
+                        <span>Delivery Location</span>
+                        <select id="delivery">
+                            <option>Select Delivery Location</option>
+                            <option name="haryana" value="haryana">Haryana</option>
+                            <option name="delhi" value="delhi">Delhi</option>
+                            <option name="mumbai" value="mumbai">Mumbai</option>
+                            <option name="punjab" value="punjab">Punjab</option>
+                            <option name="U.P" value="U.P">Uttar Pardesh</option>
+                        </select>
+                    </div>
+
+                    <div class="Budget">
+                        <span>Budget</span>
+                        <input type="number" placeholder="e.g. ₹1000" id="amount">
+                    </div>
+                </div>
+            </div>
+
+            <div class="main_part">
+
+                <p id="contracts">Contracts</p>
+
+                <!--Cards Part-->
+                <div class="product_card">
+
+                    <div id="card">
+                        <div id="product_details">
+                            <div id="card_top">
+                                <img src="../photos/nexon.jpg" alt="product_image" id="product_image">
+                            </div>
+                            <div id="card_bottom">
+                                <p id="product_name">Nexon</p>
+                                <p><span class="pickupLocation">Haryana, India</span> <span>→</span> <span class="deliveryLocation">Delhi, India</span></p>
+                                <p id="price_date">
+                                    <span><span>₹</span><span id="price">10000</span></span>
+                                    <span>May 15, 2025</span>
+                                </p>
+                                <p>Posted by Roshan Ansari</p>
+                                <div id="bid">
+                                    <a value="0" class="shifter" onclick="productDetails(this)">View Details</a>
+                                    <a value="0" class="shifter" onclick="productDetails(this)">Place a Bid</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div id="card">
+                        <div id="product_details">
+                            <div id="card_top">
+                                <img src="../photos/jhumar.jpg" alt="product_image" id="product_image">
+                            </div>
+                            <div id="card_bottom">
+                                <p id="product_name">Jhumar</p>
+                                <p><span class="pickupLocation">Rajasthan, India</span> <span>→</span> <span class="deliveryLocation">Mumbai, India</span></p>
+                                <p id="price_date">
+                                    <span><span>₹</span><span id="price">15000</span></span>
+                                    <span >May 15, 2025</span>
+                                </p>
+                                <p>Posted by</p>
+                                <div id="bid">
+                                    <a value="1" class="shifter" onclick="productDetails(this)">View Details</a>
+                                    <a value="1" class="shifter" onclick="productDetails(this)">Place a Bid</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div id="card">
+                        <div id="product_details">
+                            <div id="card_top">
+                                <img src="../photos/shine.jpeg" alt="product_image" id="product_image">
+                            </div>
+                            <div id="card_bottom">
+                                <p id="product_name">Honda Shine</p>
+                                <p><span class="pickupLocation">Bihar, India</span> <span>→</span> <span class="deliveryLocation">Haryana, India</span></p>
+                                <p id="price_date">
+                                    <span><span>₹</span><span id="price">3500</span></span>
+                                    <span>May 15, 2025</span>
+                                </p>
+                                <p>Posted by</p>
+                                <div id="bid">
+                                    <a value="2" class="shifter" onclick="productDetails(this)">View Details</a>
+                                    <a value="2" class="shifter" onclick="productDetails(this)">Place a Bid</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+
+                    <div id="card">
+                        <div id="product_details">
+                            <div id="card_top">
+                                <img src="../photos/splendor.webp" alt="product_image" id="product_image">
+                            </div>
+                            <div id="card_bottom">
+                                <p id="product_name">Hero Splendor</p>
+                                <p><span class="pickupLocation">Mumbai, India</span> <span>→</span> <span class="deliveryLocation">Goa, India</span></p>
+                                <p id="price_date">
+                                    <span><span>₹</span><span id="price">10000</span></span>
+                                    <span>May 13, 2025</span>
+                                </p>
+                                <p>Posted by</p>
+                                <div id="bid">
+                                    <a value="3" class="shifter" onclick="productDetails(this)">View Details</a>
+                                    <a value="3" class="shifter" onclick="productDetails(this)">Place a Bid</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div id="card">
+                        <div id="product_details">
+                            <div id="card_top">
+                                <img src="../photos/statue.webp" alt="product_image" id="product_image">
+                            </div>
+                            <div id="card_bottom">
+                                <p id="product_name">Statue</p>
+                                <p><span class="pickupLocation">Goa, India</span> <span>→</span> <span class="deliveryLocation">Mumbai, India</span></p>
+                                <p id="price_date">
+                                    <span><span>₹</span><span id="price">15000</span></span>
+                                    <span>May 13, 2025</span>
+                                </p>
+                                <p>Posted by</p>
+                                <div id="bid">
+                                    <a value="4" class="shifter" onclick="productDetails(this)">View Details</a>
+                                    <a value="4" class="shifter" onclick="productDetails(this)">Place a Bid</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div id="card">
+                        <div id="product_details">
+                            <div id="card_top">
+                                <img src="../photos/Vintage-Cash-Register.jpg" alt="product_image" id="product_image">
+                            </div>
+                            <div id="card_bottom">
+                                <p id="product_name">Vintage-Cash-Register</p>
+                                <p><span class="pickupLocation">Delhi, India</span> <span>→</span> <span class="deliveryLocation">Punjab, India</span></p>
+                                <p id="price_date">
+                                    <span><span>₹</span><span id="price">3500</span></span>
+                                    <span>May 13, 2025</span>
+                                </p>
+                                <p>Posted by</p>
+                                <div id="bid">
+                                    <a value="5" class="shifter" onclick="productDetails(this)">View Details</a>
+                                    <a value="5" class="shifter" onclick="productDetails(this)">Place a Bid</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div id="card">
+                        <div id="product_details">
+                            <div id="card_top">
+                                <img src="../photos/wagon R.jpeg" alt="product_image" id="product_image">
+                            </div>
+                            <div id="card_bottom">
+                                <p id="product_name">Wagon R</p>
+                                <p><span class="pickupLocation">Uttar Pradesh, India</span> <span>→</span> <span class="deliveryLocation">Punjab, India</span></p>
+                                <p id="price_date">
+                                    <span><span>₹</span><span id="price">8000</span></span>
+                                    <span>May 13, 2025</span>
+                                </p>
+                                <p>Posted by</p>
+                                <div id="bid">
+                                    <a value="6" class="shifter" onclick="productDetails(this)">View Details</a>
+                                    <a value="6" class="shifter" onclick="productDetails(this)">Place a Bid</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div id="card">
+                        <div id="product_details">
+                            <div id="card_top">
+                                <img src="../photos/globe.jpg" alt="product_image" id="product_image">
+                            </div>
+                            <div id="card_bottom">
+                                <p id="product_name">Globe</p>
+                                <p><span class="pickupLocation">Delhi, India</span> <span>→</span> <span class="deliveryLocation">Haryana, India</span></p>
+                                <p id="price_date">
+                                    <span><span>₹</span><span id="price">5000</span></span>
+                                    <span>May 13, 2025</span>
+                                </p>
+                                <p>Posted by</p>
+                                <div id="bid">
+                                    <a value="7" class="shifter" onclick="productDetails(this)">View Details</a>
+                                    <a value="7" class="shifter" onclick="productDetails(this)">Place a Bid</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div id="card">
+                        <div id="product_details">
+                            <div id="card_top">
+                                <img src="../photos/dinning table set.jpg" alt="product_image" id="product_image">
+                            </div>
+                            <div id="card_bottom">
+                                <p id="product_name">Wooden Diner Table Set</p>
+                                <p><span class="pickupLocation">Punjab, India</span> <span>→</span> <span class="deliveryLocation">Delhi, India</span></p>
+                                <p id="price_date">
+                                   <span><span>₹</span><span id="price">12000</span></span>
+                                    <span>May 13, 2025</span>
+                                </p>
+                                <p>Posted by</p>
+                                <div id="bid">
+                                    <a value="8" class="shifter" onclick="productDetails(this)">View Details</a>
+                                    <a value="8" class="shifter" onclick="productDetails(this)">Place a Bid</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div id="card">
+                        <div id="product_details">
+                            <div id="card_top">
+                                <img src="../photos/eeco.jpg" alt="product_image" id="product_image">
+                            </div>
+                            <div id="card_bottom">
+                                <p id="product_name">Eeco</p>
+                                <p><span class="pickupLocation">Haryana, India</span> <span>→</span> <span class="deliveryLocation">Delhi, India</span></p>
+                                <p id="price_date">
+                                    <span><span>₹</span><span id="price">3500</span></span>
+                                    <span>May 13, 2025</span>
+                                </p>
+                                <p>Posted by</p>
+                                <div id="bid">
+                                    <a value="9" class="shifter" onclick="productDetails(this)">View Details</a>
+                                    <a value="9" class="shifter" onclick="productDetails(this)">Place a Bid</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+    <script src="../javascript/script.js"></script>
+</body>
+
+
+</html>
